@@ -1,0 +1,8 @@
+﻿NAME,TYPE,LOCATION
+"adb-aw-project","Azure Databricks Service","East US"
+"adf-datafactory-vishal","Data factory (V2)","East US"
+"awproject-synapse1","Synapse workspace","Central India"
+"awstorageproject","Storage account","East US"
+"defaultsynapsevishal","Storage account","East US"
+"defaultsynapsevishal1","Storage account","East US"
+"synapsestoragevishal","Storage account","East US"
